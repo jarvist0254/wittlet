@@ -2,6 +2,8 @@
 
 A local-first Windows companion with chat, games, lessons, and file changes you review.
 
+**Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
+
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Download-9PD8F625136L?style=flat&logo=windows)](https://apps.microsoft.com/detail/9PD8F625136L)
 [![Product Overview](https://img.shields.io/badge/JE_Horizon-Official_Website-0ea5e9?style=flat)](https://wittlet.jehorizon.com/)
 
@@ -78,3 +80,7 @@ Credit applies to this public product documentation. See the repository license 
   url = {https://github.com/jarvist0254/wittlet}
 }
 ```
+
+Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
+
+[je-horizon-discord]: https://discord.gg/PtuHZDv5ju
