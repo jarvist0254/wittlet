@@ -1,3 +1,32 @@
+<!-- jeh-hero -->
+<div align="center">
+
+# ✨ Wittlet by JE Horizon
+
+**Offline-First Ambient Windows Desktop Companion — Local GGUF Chat · Mini-Games · Lessons · Reviewed File Tasks**
+
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-9PD8F625136L-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9PD8F625136L)
+[![Official Website](https://img.shields.io/badge/Website-JE_Horizon-0ea5e9?style=for-the-badge)](https://wittlet.jehorizon.com/)
+[![Documentation](https://img.shields.io/badge/Docs-User_Guide-10b981?style=for-the-badge)](https://jehorizon.com/help/wittlet/)
+![Privacy](https://img.shields.io/badge/Data-100%25_Local_Persistence-0f172a?style=for-the-badge)
+![Stack](https://img.shields.io/badge/Stack-Local_GGUF_%7C_Zero_Cloud_Recording-6366f1?style=for-the-badge)
+[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PtuHZDv5ju)
+
+[**Download on Microsoft Store**](https://apps.microsoft.com/detail/9PD8F625136L) · [**Product Page**](https://wittlet.jehorizon.com/) · [**Help & Setup**](https://jehorizon.com/help/wittlet/) · [**Installation**](docs/installation.md) · [**Architecture & Privacy**](docs/features.md) · [**Report an Issue**](../../issues)
+
+</div>
+
+```mermaid
+flowchart LR
+    DESK["Floating Desktop Companion"] --> CHAT["Offline Local GGUF Chat, Games & Lessons"]
+    DESK --> TASK["Proposed Local File Action"]
+    TASK --> GATE{"Operator Review Gate"}
+    GATE -->|"Approve"| APPLY["Write to Local Disk"]
+```
+
+---
+<!-- /jeh-hero -->
+
 # Wittlet by JE Horizon
 
 A local-first Windows companion with chat, games, lessons, and file changes you review.
@@ -84,3 +113,20 @@ Credit applies to this public product documentation. See the repository license 
 Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
 
 [je-horizon-discord]: https://discord.gg/PtuHZDv5ju
+
+
+<!-- jeh-ecosystem-nav -->
+---
+
+<div align="center">
+
+### 🧭 Explore the JE Horizon Ecosystem
+
+| 🖥️ Multi-GPU & OS | 🪟 Microsoft Store Apps | 🔬 Local-AI Research & Models |
+|---|---|---|
+| [**Pool Forge** (Multi-GPU VRAM Pooling)](https://github.com/jarvist0254/poolforge) | [**Qovaryx** (`9PM4GV91FGFC`)](https://apps.microsoft.com/detail/9PM4GV91FGFC) · [**PyRe GPU**](https://github.com/jarvist0254/pyre-gpu) | [**JE Horizon Research Hub**](https://github.com/jarvist0254/research) |
+| [**Herizon Linux** (Debian 13 + Offline AI)](https://github.com/jarvist0254/herizon-linux) | [**OmniHorizon CRM**](https://github.com/jarvist0254/omnihorizon-crm) · [**ContractorDesk**](https://github.com/jarvist0254/contractordesk) | [**Hugging Face (`tjarvis91`)**](https://huggingface.co/tjarvis91) |
+| [**The Harness & J-Link** (4-Bay GPU Fabric)](https://github.com/jarvist0254/the-harness) | [**FilePerch**](https://github.com/jarvist0254/fileperch) · [**CutoverCheck**](https://github.com/jarvist0254/cutovercheck) · [**RevLatch**](https://github.com/jarvist0254/revlatch) · [**ScopeStamp**](https://github.com/jarvist0254/scopestamp) · [**Wittlet**](https://github.com/jarvist0254/wittlet) | [**Qovaryx Archive (`Qovaryx`)**](https://huggingface.co/Qovaryx) · [**Portfolio**](https://jarvist0254.github.io) |
+
+</div>
+<!-- /jeh-ecosystem-nav -->
