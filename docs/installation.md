@@ -1,3 +1,23 @@
+<!-- jeh-ms-store -->
+<div align="center">
+
+[![Open in Microsoft Store](https://img.shields.io/badge/🪟_Open_in_Microsoft_Store-Launch_Store_App-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9PD8F625136L?launch=true&mode=full)
+[![Direct Store Installer](https://img.shields.io/badge/Get_from_Microsoft-Direct_Store_Installer-005A9E?style=for-the-badge&logo=microsoft&logoColor=white)](https://get.microsoft.com/installer/download/9PD8F625136L)
+
+[**🪟 Open in Microsoft Store App**](https://apps.microsoft.com/detail/9PD8F625136L?launch=true&mode=full) · [**⚡ Direct Store Launcher (`.exe`)**](https://get.microsoft.com/installer/download/9PD8F625136L) · [**Store Web Listing (`9PD8F625136L`)**](https://apps.microsoft.com/detail/9PD8F625136L)
+
+</div>
+
+> **Quick Launch on Windows 10/11:** Click **[🪟 Open in Microsoft Store App](https://apps.microsoft.com/detail/9PD8F625136L?launch=true&mode=full)** above, or run in PowerShell / Windows Terminal:
+> ```powershell
+> Start-Process "ms-windows-store://pdp/?ProductId=9PD8F625136L"
+> # Or install directly via WinGet:
+> winget install --id 9PD8F625136L --source msstore
+> ```
+
+---
+<!-- /jeh-ms-store -->
+
 # Installation & Setup Guide — Wittlet by JE Horizon
 
 ## Installing from the Microsoft Store
